@@ -20,5 +20,5 @@ Update ...src/utils/Localization.js to require the libraries corresponding to th
 
 Edit src/settings.json to include the new language name and language code in the supportedLocales setting.
 
-* Run <tt>tx pull -f -l <lang-code> </tt> to pull the new translation files into the source tree from Transifex.
+* Run <tt>tx pull -f -l {language-code} </tt> to pull the new translation files into the source tree from Transifex.
 
