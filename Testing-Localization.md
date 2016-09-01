@@ -20,7 +20,7 @@
  * Their names should be translated
  * You should be able to add at least one to a project
 * Click on a couple of blocks in the block palette
- * The pop-up description should be translated
+ * The pop-up description should be translated [note: if any description placeholders have been changed, none will appear]
 * Click on the project info tab (yellow tab in upper right)
  * The buttons share by [Airdrop|Email] should be translated
  * Click Share by Email
@@ -33,11 +33,12 @@
  * The green flag should work to play the project
 * Check the About page (book icon)
  * It should load
- * The number tags should work (in the diagrams)
+ * The number tags should work (in the diagrams) [A change to any {N, number} placeholder will cause none of them to work]
 
 ## TODO: Open questions
 * How should we deal with string length that overflows ScratchJr containers?
  * The containers were designed to fit English strings
 * Are there languages where a significant portion of people would be more comfortable with the numerals used in that language than with Arabic numerals?
  * If so, should ScratchJr change anything to accommodate other numerals?
+* Should we be adding language keyboard variants and checking that we can input characters in the language?
 * Create a page for Most Important Workflows test cases
