@@ -10,6 +10,7 @@
 * Test a few popular languages, a few right-to-left languages (when they have been added to ScratchJr), and a few non-Latin-alphabet languages (Khmer, Chinese, etc.) for each release using the most important workflows
 
 ## What to test when a new language is added to ScratchJr
+* See https://github.com/LLK/scratchjr/issues/108 for an example of testing ScratchJr with a new language
 ### Test a couple of representative things from each group of items on each page
 * Create a new project
  * The title should be “project-n” which should be translated
