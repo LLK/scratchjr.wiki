@@ -19,6 +19,13 @@
 * Click on a couple of backgrounds from the library
  * Their names should be translated
  * You should be able to add at least one to a project
+* Click on a couple of blocks in the block palette
+ * The pop-up description should be translated
+* Click on the project info tab (yellow tab in upper right)
+ * The buttons share by [Airdrop|Email] should be translated
+ * Click Share by Email
+ * The parental gate should be translated
+ * After answering the parental gate the email template is translated and has the project attached (name translated)
 * Check some sample projects
  * They may have strings in the project that could break project if incorrectly formatted, etc.
  * Check Farm, Seasons, Playing soccer/ Friends
