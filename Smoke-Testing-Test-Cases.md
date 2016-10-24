@@ -5,6 +5,9 @@ These test cases need to be completed for iOS devices & Android devices.
 ### Test Cases
 * Create a **new project**
  * The title should be “project-n”
+* Access an **existing project**
+ * Should be editable
+ * Should still work
 * Click on a couple of **characters** from the library
  * They should have names
  * You should be able to add at least one character to a project
