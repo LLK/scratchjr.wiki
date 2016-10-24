@@ -30,3 +30,12 @@ These test cases need to be completed for iOS devices & Android devices.
 
 ### TODO
 Should we use the "test project" and make it available somewhere consistent?
+
+Note for all devices that share the lifelongkindergartenipad@gmail.com email account: searching for test project in the inbox will show a copy of the test project.
+
+Testing with test project should include modifying it in addition to running it.
+
+Update [testing template spreadsheet](https://docs.google.com/spreadsheets/d/10_U6TR30gCvM6XZsMfXm2rETIR294BsHrTZZqlur7hs/edit?usp=sharing)
+
+This was a spreadsheet we circulated with Android beta testers for feedback (and to get a variety of devices tested). Instructions were to duplicate the spreadsheet, and then send us link to results.
+
